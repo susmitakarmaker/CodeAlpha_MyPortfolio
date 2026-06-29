@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#about" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="about" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Hi, I'm <span class="gradient-text">Susmita Karmaker </span></h1>
+                <h2>Frontend Developer</h2>
+                <p>An aspiring Software Engineer with a passion for building modern, responsive frontend applications
+                    using clean code, smooth animations, and efficient logic.</p>
+
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-filled">Hire Me</a>
+                    <a href="#projects" class="btn btn-outline">View Work</a>
+                </div>
+
+                <div class="social-icons">
+                    <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fas fa-globe"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-image-container">
+                <div class="profile-circle">
+                    <img src="profile1.jpeg" alt="Rehana">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="skills" class="skills-section">
+        <h2>My Skills</h2>
+
+        <p class="skills-subtitle">Here I'll showcase my technical skills, tools, and technologies I work with.</p>
+
+        <div class="skills-container">
+            <div class="skill-card">HTML5</div>
+            <div class="skill-card">CSS3</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">Bootstrap</div>
+            <div class="skill-card">Responsive Design</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">C</div>
+            <div class="skill-card">C++</div>
+            <div class="skill-card">Java</div>
+            <div class="skill-card">Git & GitHub</div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <h2>My Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>Interactive Image Gallery</h3>
+                <p>A fluid, responsive grid layout featuring a custom vanilla JavaScript lightbox and smooth
+                    transitions.</p>
+                <a href="https://github.com/susmitakarmaker/CodeAlpha_ImageGallery" target="_blank"
+                    class="project-link">View Code &rarr;</a>
+            </div>
+            <div class="project-card">
+                <h3>Modern Calculator</h3>
+                <p>A sleek matte-dark calculator with custom keyboard support and fixed decimal precision logic.</p>
+                <a href="https://github.com/susmitakarmaker/CodeAlpha_Calculator" target="_blank"
+                    class="project-link">View Code &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Get In Touch</h2>
+        <p>Feel free to reach out for collaborations or just a friendly chat!</p>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Message Sent Successfully!');">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn btn-filled" style="border-radius: 8px;">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Susmita Karmaker. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
